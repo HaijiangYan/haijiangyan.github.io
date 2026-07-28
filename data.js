@@ -110,6 +110,9 @@ const PROFILE = {
       title: "Understanding Human-like Solutions in Combinatorial Optimization via Learning and Search",
       authors: "Haijiang Yan†, Jian-Qiao Zhu†, Liqiang Huang, Ming Meng",
       venue: "Submitted",
+      links: [
+        { label: "ArXiv", url: "https://arxiv.org/abs/2607.23854" }
+      ]
     },
     {
       year: 2025,
