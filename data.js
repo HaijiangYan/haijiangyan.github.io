@@ -82,7 +82,7 @@ const PROFILE = {
       featured: true,
       title: "Sampling from Implicit Bayesian Models: Towards a General Framework for Cognitive Modeling",
       authors: "Haijiang Yan, Jenny Zhou, Yitong Lin, Nick Chater, Adam Sanborn",
-      venue: "Submitted",
+      venue: "Under review",
     //   note: " ",
       links: [
         { label: "PsyArXiv", url: "https://doi.org/10.31234/osf.io/m9b2y_v1" },
@@ -134,7 +134,7 @@ const PROFILE = {
       year: 2026,
       type: "Elicitation",
       featured: true,
-      title: "Universality of Facial Affect in Representations but Not Expectations: Individual Facial Affect Recognition across Cultures",
+      title: "Universality of Facial Affect in Representations but Not Expectations: Block-wise MCMCP",
       authors: "Haijiang Yan, Nick Chater, Adam Sanborn",
       venue: "In preparation",
     }, 
