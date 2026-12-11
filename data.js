@@ -13,7 +13,7 @@ const PROFILE = {
   about: [
     "Currently a final-year PhD student in Psychology at the University of Warwick. Here, I work with Adam Sanborn and Nick Chater, studying human cognition and behavior with tools from Bayesian modeling and machine learning. I am particularly interested in the intersection of human cognition and artificial intelligence, exploring how AI can drive theoretical discoveries about human cognition and, conversely, how insights into human decision-making can inform the development of more capable and human-aligned AI systems.",
     // "I am a researcher in [field] at [institution]. My work focuses on [core research question].",
-    "Before joining Warwick, I received a BSc degrees from Peking University and a MSc degree from University of Chinese Academy of Sciences."
+    "Before joining Warwick, I received a BSc degrees from Peking University and a MSc degree from University of Chinese Academy of Sciences. Will soon join the University of Hong Kong as a postdoctoral researcher in the Department of Psychology.",
   ],
 
   interests: [
@@ -39,7 +39,7 @@ const PROFILE = {
 
   positions: [
     {
-      dates: "2026–Present",
+      dates: "4.2026–11.2026",
       title: "Part-time Research Assistant",
       org: "University of Warwick",
       details: "Under an ESRC grant led by Prof. Adam Sanborn."
@@ -48,7 +48,7 @@ const PROFILE = {
 
   education: [
     {
-      dates: "2026–Present",
+      dates: "2022–2026",
       title: "PhD in Psychology",
       org: "University of Warwick. Supervised by Prof. Adam Sanborn and Prof. Nick Chater.",
       details: "“A General Cognitive Model based on Sampling and Probabilistic Representations”."
@@ -130,6 +130,18 @@ const PROFILE = {
 
 
 
+    
+    {
+      year: 2026,
+      type: "Elicitation",
+      featured: true,
+      title: "Reading Individual Minds from Decisions: Quickly Recovering Complex and Generalizable Mental Representations of Facial Affect",
+      authors: "Haijiang Yan, Christian Tsvetkov, Nick Chater, Adam Sanborn",
+      venue: "Cognitive Science",
+      links: [
+        { label: "Paper", url: "https://doi.org/10.1111/cogs.70293" }
+      ]
+    },
     {
       year: 2026,
       type: "Elicitation",
@@ -138,17 +150,6 @@ const PROFILE = {
       authors: "Haijiang Yan, Nick Chater, Adam Sanborn",
       venue: "In preparation",
     }, 
-    {
-      year: 2026,
-      type: "Elicitation",
-      featured: true,
-      title: "Reading Individual Minds from Decisions: Quickly Recovering Complex and Generalizable Mental Representations of Facial Affect",
-      authors: "Haijiang Yan, Christian Tsvetkov, Nick Chater, Adam Sanborn",
-      venue: "Under review",
-      links: [
-        { label: "PsyArXiv", url: "https://doi.org/10.31234/osf.io/5hm49" }
-      ]
-    },
     {
       year: 2026,
       type: "Elicitation",
@@ -172,7 +173,7 @@ const PROFILE = {
 
     {
       year: 2021,
-      type: "MSc before 2021",
+      type: "Mental disorder (MSc before 2021)",
       featured: true,
       title: "Large-scale Network Dysfunction in Youths with Internet Gaming Disorder: a Meta-analysis of Resting-state Functional Connectivity Studies",
       authors: "Haijiang Yan, Qi Li, Kai Yu, Guozhen Zhao",
@@ -181,7 +182,7 @@ const PROFILE = {
     }, 
     {
       year: 2021,
-      type: "MSc before 2021",
+      type: "Mental disorder (MSc before 2021)",
       featured: true,
       title: "What Leads Gaming to be Problematically Addictive for Certain People instead of Others? Correlates of Personality, Protective Factors and Biaxial Structure of Internet Gaming Disorder",
       authors: "Haijiang Yan, Guozhen Zhao, Kai Yu, Xianghong Sun",
